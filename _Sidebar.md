@@ -15,7 +15,7 @@
 
 **Concept**
 * [Samenwerkingscontract](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/uploads/168c7dd304a627d38073aa17035005bb/Samenwerkings_document.pdf)
-* [Debriefing](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/uploads/22e84595219efb0a34d3a055c96dc28e/Debriefing.pdf)
+* [Debriefing](https://github.com/Semmyv/Documents-Portfolio/files/12748334/Debriefing.Rosh.pdf)
 * [Trelloboard](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Trello-board)
 * [Brainstorm (Discover Phase)](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Brainstorm-(Discover-Phase))
 * [Brainstorm (Develop Phase)](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Brainstorm-(Develop-Phase))
