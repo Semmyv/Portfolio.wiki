@@ -1,3 +1,6 @@
-This da side bar mate
+# Home
+[> Home](google.com)
 
-**Bangbang....**
+# Leeswijzer
+# Leeruitkomsten
+[> Home](google.com)
