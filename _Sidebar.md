@@ -26,3 +26,27 @@
 * [Design Challenge](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Design-Challenge)
 * [Concepting document](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Concepting-Document)
 * [Presentaties](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Presentaties)
+
+**Interaction Design**
+* [Printpal styleguide](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Styleguide-Printpal)
+* [Printpal UI](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Printpal-UI)
+* [Printpal UI Design Principles](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Printpal-UI-Design-Principles)
+* [Usertests](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Usertests)
+* [Portfolio website UI](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Portfolio-website-UI)
+
+**Interactive Media Product**
+* [Development Challenge 1](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Development-Challenge-1)
+* [Development Challenge 2](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Development-Challenge-2)
+* [Valorant API Project](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Valorant-API-project)
+* [Pixel-Art Hover](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Pixel-Art-Hover)
+* [Stopwatch](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Stopwatch)
+* [PWA](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Mijn-eerste-PWA-(Progressive-Web-App))
+* [Printpal PWA](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Printpal-PWA)
+* [Userstories](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Userstories)
+* [Definition of Done](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Definition-of-Done)
+* [Portfolio website development](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Portfolio-website-development)
+* [Minimal Viable Product](https://git.fhict.nl/I481695/portfolio-semester-3/-/wikis/Minimal-Viable-Product)
+
+**Transferable code**
+
+
