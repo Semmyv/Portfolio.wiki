@@ -1,5 +1,5 @@
 **Home**
-* [Home](google.com)
+* [Home](https://github.com/Semmyv/Portfolio/wiki)
 
 **Leeswijzer**
 * Leeswijzer
